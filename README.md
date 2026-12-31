@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This project has moved.** The canonical home is now
+> [better-wealth/better-anonymity](https://github.com/better-wealth/better-anonymity).
+> This personal copy is archived; please star, fork, and file issues there.
+> Homebrew: `brew install johnpatrickroach/better-anonymity/better-anonymity`
+> (tap now serves v1.0.5 from the org repo).
+
 # better-anonymity
 
 ## MacOS Security, Privacy & Anonymity Tools
